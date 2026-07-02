@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="quiz-container">
+    <div id="quizScreen">
+      <div class="progress">Question <span id="qNum">1</span> / <span id="qTotal">5</span></div>
+      <h2 id="question">Question text here</h2>
+      <div id="options" class="options"></div>
+      <button id="nextBtn" class="next-btn">Next</button>
+    </div>
+
+    <div id="resultScreen" class="result-screen hidden">
+      <h2>Quiz Complete!</h2>
+      <p class="score">You scored <span id="finalScore">0</span> / <span id="maxScore">5</span></p>
+      <button id="restartBtn" class="next-btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
